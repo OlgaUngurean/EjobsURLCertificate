@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #5bc0be;
+}
+
+#main-content{
+    height: 500px;
+    width:  600px;
+    margin: 0 auto;
+    background-image: url('image/IT beginner diploma.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+#main-header{
+    background-color: #3a506b;
+    color: #f4d35e;
+    padding: 40px;
+    text-align: center;
+    font-family: 'Helvetica', sans-serif;
+    border-top: 3px solid #5bc0be;
+}
+#main-footer{
+    background-color: #1c2541;
+    color: #edf2f4;
+    padding: 20px;
+    text-align: right;
+    font-size: 16px;
+    border-top: 2px solid #f4d35e;
+}
